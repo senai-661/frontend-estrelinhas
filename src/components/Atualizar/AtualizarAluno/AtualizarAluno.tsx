@@ -14,7 +14,7 @@ export default function PAtualizarAluno() {
     cpf: "",
     dataNascimento: "",
     celular: "",
-    statusAluno: "ATIVO", // ajusta valores
+    statusAluno: "ATIVO", 
     endereco: "",
     email: "",
   });
