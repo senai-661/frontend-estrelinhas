@@ -11,7 +11,7 @@ class AuthRequests {
      */
     constructor() {
         // endereço do servidor
-        this.serverUrl = 'http://localhost:3333';
+        this.serverUrl = import.meta.env.VITE_API_URL;;
         // rota do servidor
         this.endpointLogin = '/api/login';
     }
